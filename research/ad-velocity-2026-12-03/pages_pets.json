@@ -1,0 +1,73 @@
+{
+  "niche": "pets",
+  "scanned_at": "2026-12-03",
+  "source": "Meta Ads connector ads_library_search",
+  "queries": [
+    {"terms": "dog car", "countries": ["US"], "status": "ACTIVE", "estimated_total_count": 64611},
+    {"terms": "dog shedding", "countries": ["US"], "status": "ACTIVE", "estimated_total_count": 2519},
+    {"terms": "cat litter", "countries": ["US"], "status": "ACTIVE", "estimated_total_count": 9135},
+    {"terms": "dog car seat", "countries": ["US"], "status": "ACTIVE", "estimated_total_count": 17061}
+  ],
+  "pages": [
+    {
+      "page_id": "150699474786127",
+      "page_name": "Chariacter/8",
+      "found_by": "dog shedding",
+      "product_hint": "6×14mm Door Hinge Thread Repair Screws Kit",
+      "currencies": ["USD"],
+      "total_all": 28764,
+      "total_active": 311,
+      "sample_created": [1796286563, 1796286561, 1796286562, 1796286562, 1796286564, 1796286561, 1796286562, 1796286562, 1796286563, 1796286562, 1796280209, 1796280209, 1796280208, 1796280212, 1796280210, 1796280201, 1796280157, 1796280212, 1796280207, 1796280204, 1796280154, 1796280140, 1796280207, 1796280207, 1796280203, 1796280204, 1796280156, 1796280203, 1796280209, 1796280210, 1796280202, 1796280202, 1796278101, 1796280210, 1796280213, 1796278100, 1796280210, 1796280210, 1796280204, 1796280207, 1796280202, 1796280200, 1796280153, 1796278106, 1796280207, 1796280142, 1796280204, 1796278099, 1796280212, 1796278040],
+      "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1788802745993059",
+      "scout_note": "General multi-product store, not a single-product page: the sample mixes door hinge screws, eyeliner, hemming tape and other items, with a 'New Pet Pro Grooming Tool' in only 5 of 50 ads."
+    },
+    {
+      "page_id": "1087833804405185",
+      "page_name": "Catcornrpets1",
+      "found_by": "dog shedding",
+      "product_hint": "Lightweight Foldable Electric Wheelchair",
+      "currencies": ["USD"],
+      "total_all": 511,
+      "total_active": 21,
+      "sample_created": [1796278562, 1796278553, 1796278553, 1796278553, 1796278552, 1796278553, 1796278493, 1796278495, 1796278303, 1796278303, 1796278302, 1796278303, 1796278302, 1796278303, 1796278303, 1796278302, 1796281706, 1796281770, 1796195783, 1796195637, 1796204724, 1796204725, 1796204722, 1796204723, 1796204721, 1796204718, 1796204786, 1796204716, 1796204633, 1796204633, 1796204633, 1796204633, 1796204633, 1796204632, 1796204632, 1796115366, 1796115366, 1796115365, 1796115366, 1796115365, 1796115294, 1796115281, 1796115280, 1796115280, 1796115280, 1796115282, 1796115282, 1796023957, 1796023953, 1796023952],
+      "example_snapshot_url": "https://www.facebook.com/ads/library/?id=2581733712332087",
+      "scout_note": "Despite the pet-style name, 43 of 50 sampled ads push an electric wheelchair (a medical product, out of scope); the portable pet hair dryer and grooming blower appears in only 4 ads."
+    },
+    {
+      "page_id": "1409408398925505",
+      "page_name": "Daily Deals Shop",
+      "found_by": "cat litter",
+      "product_hint": "Sit back, relax, and enjoy the moment. 😎",
+      "currencies": ["USD"],
+      "total_all": 15,
+      "total_active": 8,
+      "sample_created": [1796278828, 1796278827, 1796278826, 1796279006, 1796279004, 1796279000, 1796279006, 1796204328, 1796203921, 1796204236, 1796204325, 1796199531, 1796199508, 1795846613, 1795846485],
+      "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1018073867428622",
+      "scout_note": "Small deals store running three product lines: a cat litter routine upgrade (5 ads), an unnamed product titled 'Sit back, relax' (8 ads) and a porch package protector (2 ads)."
+    },
+    {
+      "page_id": "954032581137825",
+      "page_name": "Whisker & Wild",
+      "found_by": "cat litter",
+      "product_hint": "Does your house smell like cat poop?",
+      "currencies": ["USD"],
+      "total_all": 5,
+      "total_active": 5,
+      "sample_created": [1796268947, 1796268943, 1796269003, 1795761460, 1795761469],
+      "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1710326000488253",
+      "scout_note": "All 5 ads use different titles on one theme, killing cat poop and litter smell in the house, so the product is likely a litter odor control item, but the titles do not name it."
+    },
+    {
+      "page_id": "1125047520692014",
+      "page_name": "ElitePad",
+      "found_by": "cat litter",
+      "product_hint": "Biggest Sale is Live now for Limited Time!!",
+      "currencies": ["USD"],
+      "total_all": 13,
+      "total_active": 9,
+      "sample_created": [1796304546, 1796304542, 1796304537, 1796227393, 1796227382, 1796227387, 1796227390, 1796227394, 1796227391, 1791379358, 1791367189, 1788173361, 1788026444],
+      "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1858868705150748",
+      "scout_note": "Every title is a generic sale message, so the product cannot be identified from titles; the page name and the cat litter match hint at a pad or mat."
+    }
+  ]
+}

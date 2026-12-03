@@ -105,6 +105,8 @@ Kill and scale rules (house rules, adjustable by Dhruv):
 - Pause any ad with zero purchases once its spend reaches break-even CAC.
 - Pause a product test if half its budget is spent and blended CAC is above break-even.
 - Raise budget by at most 30% every 48 hours, and only while 3-day blended CAC is at or under target CAC.
+- Proposed Dec 3, 2026, pending in `reports/decisions.md` (from the ad-spy method): buying-intent check. When a product test's spend reaches 1x break-even CAC with zero add-to-carts, kill the product, not just the ad. At 1.5x with add-to-carts but zero checkouts started, kill it. At 2x with zero purchases, kill it.
+- Proposed Dec 3, 2026, pending: every test campaign runs at least 10 ads (3 to 5 hooks on each of 2 or 3 angles).
 
 Cash: keep at least 3 weeks of planned ad spend plus product cost in reserve. New stores wait for payouts and can have funds held.
 
@@ -126,7 +128,8 @@ Never assume revenue, ROAS or gross margin equals profit.
 
 | Need | Use first | Fallback |
 |---|---|---|
-| Competitor ads (Meta, TikTok) | Foreplay MCP | Claude in Chrome on the Meta Ad Library and TikTok Creative Center. The Meta Ad Library API does not return US commercial ads. |
+| Competitor ads (Meta, TikTok) | Foreplay MCP | Meta Ads connector `ads_library_search`, which does return US commercial ads (checked Dec 3, 2026: page, link title, creation time, snapshot link; newest 50 per call; no spend, reach or stop dates). Claude in Chrome on the Meta Ad Library and TikTok Creative Center. |
+| Scaling pages (ad velocity) | `scripts/ad_velocity.py` on scan data from the Meta Ads connector, rerun weekly so snapshots show the trend | Foreplay brand analytics (first ad date, daily launches) when credits allow |
 | Google Trends, Amazon bestsellers and reviews, Reddit, TikTok Creative Center | Claude in Chrome (Dhruv's browser) | Web search and fetch; note when a site blocked access |
 | Competitor stores | Claude in Chrome, reading the live pages | Web fetch |
 | Supplier listings (Alibaba, Global Sources, Made-in-China, Syncee) | Claude in Chrome | Web search |

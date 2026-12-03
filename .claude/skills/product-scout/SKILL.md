@@ -25,6 +25,7 @@ Sources, in this order, using the tool routing in CLAUDE.md section 6:
 2. Amazon bestsellers and customer reviews
 3. TikTok Creative Center for creative trends
 4. Competitor ads through Foreplay
+   - Ad velocity lens: pages pushing one product hard right now. Collect page data with the Meta Ads connector (`ads_library_search`) into `research/ad-velocity-<date>/pages_<niche>.json`, then run `python3 scripts/ad_velocity.py research/ad-velocity-<date>`. SHORTLIST pages are leads only; most ship from China, so check US stock (CJ US warehouse) before adding one to `data/candidates.csv`.
 5. Reddit for customer problems and complaints
 6. Competitor stores
 7. Alibaba, Global Sources and Made-in-China for preliminary supplier availability

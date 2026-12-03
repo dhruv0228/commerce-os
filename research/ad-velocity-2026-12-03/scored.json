@@ -1,0 +1,149 @@
+[
+  {
+    "page_id": "1409408398925505",
+    "page_name": "Daily Deals Shop",
+    "niche": "pets",
+    "found_by": "cat litter",
+    "product_hint": "Sit back, relax, and enjoy the moment. \ud83d\ude0e",
+    "scout_note": "Small deals store running three product lines: a cat litter routine upgrade (5 ads), an unnamed product titled 'Sit back, relax' (8 ads) and a porch package protector (2 ads).",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1018073867428622",
+    "total_all": 15,
+    "total_active": 8,
+    "sampled": 15,
+    "first_ad_days": 5.7,
+    "new_7d": 15,
+    "largest_burst": 7,
+    "trend_basis": "proxy: launches last 7 days 15 vs 7 before 0 (first scan)",
+    "active_share": 0.53,
+    "checks": {
+      "young": "PASS",
+      "fast": "PASS",
+      "climbing": "PASS",
+      "not_descaling": "PASS"
+    },
+    "passes": 4,
+    "verdict": "SHORTLIST",
+    "notes": [
+      "climbing and descaling become real once next week's snapshot exists"
+    ],
+    "scanned_at": "2026-12-03"
+  },
+  {
+    "page_id": "150699474786127",
+    "page_name": "Chariacter/8",
+    "niche": "pets",
+    "found_by": "dog shedding",
+    "product_hint": "6\u00d714mm Door Hinge Thread Repair Screws Kit",
+    "scout_note": "General multi-product store, not a single-product page: the sample mixes door hinge screws, eyeliner, hemming tape and other items, with a 'New Pet Pro Grooming Tool' in only 5 of 50 ads.",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1788802745993059",
+    "total_all": 28764,
+    "total_active": 311,
+    "sampled": 50,
+    "first_ad_days": ">=0.7",
+    "new_7d": "50+",
+    "largest_burst": 35,
+    "trend_basis": "first scan; newest 50 ads all in the last 14 days, so no proxy",
+    "active_share": 0.01,
+    "checks": {
+      "young": "UNKNOWN",
+      "fast": "PASS",
+      "climbing": "UNKNOWN",
+      "not_descaling": "UNKNOWN"
+    },
+    "passes": 1,
+    "verdict": "WATCH",
+    "notes": [
+      "first ad date hidden behind the newest 50; check in the Ad Library or Foreplay",
+      "climbing and descaling become real once next week's snapshot exists"
+    ],
+    "scanned_at": "2026-12-03"
+  },
+  {
+    "page_id": "1087833804405185",
+    "page_name": "Catcornrpets1",
+    "niche": "pets",
+    "found_by": "dog shedding",
+    "product_hint": "Lightweight Foldable Electric Wheelchair",
+    "scout_note": "Despite the pet-style name, 43 of 50 sampled ads push an electric wheelchair (a medical product, out of scope); the portable pet hair dryer and grooming blower appears in only 4 ads.",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=2581733712332087",
+    "total_all": 511,
+    "total_active": 21,
+    "sampled": 50,
+    "first_ad_days": ">=3.7",
+    "new_7d": "50+",
+    "largest_burst": 16,
+    "trend_basis": "first scan; newest 50 ads all in the last 14 days, so no proxy",
+    "active_share": 0.04,
+    "checks": {
+      "young": "UNKNOWN",
+      "fast": "PASS",
+      "climbing": "UNKNOWN",
+      "not_descaling": "UNKNOWN"
+    },
+    "passes": 1,
+    "verdict": "WATCH",
+    "notes": [
+      "first ad date hidden behind the newest 50; check in the Ad Library or Foreplay",
+      "climbing and descaling become real once next week's snapshot exists"
+    ],
+    "scanned_at": "2026-12-03"
+  },
+  {
+    "page_id": "1125047520692014",
+    "page_name": "ElitePad",
+    "niche": "pets",
+    "found_by": "cat litter",
+    "product_hint": "Biggest Sale is Live now for Limited Time!!",
+    "scout_note": "Every title is a generic sale message, so the product cannot be identified from titles; the page name and the cat litter match hint at a pad or mat.",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1858868705150748",
+    "total_all": 13,
+    "total_active": 9,
+    "sampled": 13,
+    "first_ad_days": 96.2,
+    "new_7d": 9,
+    "largest_burst": 6,
+    "trend_basis": "proxy: launches last 7 days 9 vs 7 before 0 (first scan)",
+    "active_share": 0.69,
+    "checks": {
+      "young": "PASS",
+      "fast": "FAIL",
+      "climbing": "PASS",
+      "not_descaling": "PASS"
+    },
+    "passes": 3,
+    "verdict": "DROP",
+    "notes": [
+      "climbing and descaling become real once next week's snapshot exists"
+    ],
+    "scanned_at": "2026-12-03"
+  },
+  {
+    "page_id": "954032581137825",
+    "page_name": "Whisker & Wild",
+    "niche": "pets",
+    "found_by": "cat litter",
+    "product_hint": "Does your house smell like cat poop?",
+    "scout_note": "All 5 ads use different titles on one theme, killing cat poop and litter smell in the house, so the product is likely a litter odor control item, but the titles do not name it.",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1710326000488253",
+    "total_all": 5,
+    "total_active": 5,
+    "sampled": 5,
+    "first_ad_days": 6.7,
+    "new_7d": 5,
+    "largest_burst": 3,
+    "trend_basis": "proxy: launches last 7 days 5 vs 7 before 0 (first scan)",
+    "active_share": 1.0,
+    "checks": {
+      "young": "PASS",
+      "fast": "FAIL",
+      "climbing": "PASS",
+      "not_descaling": "PASS"
+    },
+    "passes": 3,
+    "verdict": "DROP",
+    "notes": [
+      "climbing and descaling become real once next week's snapshot exists"
+    ],
+    "scanned_at": "2026-12-03"
+  }
+]
