@@ -1,49 +1,52 @@
 [
   {
-    "page_id": "1409408398925505",
-    "page_name": "Daily Deals Shop",
-    "niche": "pets",
-    "found_by": "cat litter",
-    "product_hint": "Sit back, relax, and enjoy the moment. \ud83d\ude0e",
-    "scout_note": "Small deals store running three product lines: a cat litter routine upgrade (5 ads), an unnamed product titled 'Sit back, relax' (8 ads) and a porch package protector (2 ads).",
-    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1018073867428622",
-    "total_all": 15,
-    "total_active": 8,
-    "sampled": 15,
-    "first_ad_days": 5.7,
-    "new_7d": 15,
-    "largest_burst": 7,
-    "trend_basis": "proxy: launches last 7 days 15 vs 7 before 0 (first scan)",
-    "active_share": 0.53,
+    "page_id": "826455577228601",
+    "page_name": "Tremendousup7",
+    "niche": "desk-tech",
+    "found_by": "cable management",
+    "product_hint": "\u2708\ufe0f RFID Passport Holder \u2013 Slim Hard Shell Case with Magnetic Closure",
+    "scout_note": "Link titles are almost all an RFID passport holder in a magnetic hard shell case, and the magnetic cord organizer that surfaced this page in discovery does not appear in this sample.",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1845086536530184",
+    "total_all": 63922,
+    "total_active": 4274,
+    "sampled": 50,
+    "first_ad_days": ">=0.5",
+    "new_7d": "50+",
+    "largest_burst": 50,
+    "trend_basis": "first scan; newest 50 ads all in the last 14 days, so no proxy",
+    "active_share": 0.07,
     "checks": {
-      "young": "PASS",
+      "young": "UNKNOWN",
       "fast": "PASS",
-      "climbing": "PASS",
-      "not_descaling": "PASS"
+      "climbing": "UNKNOWN",
+      "not_descaling": "UNKNOWN"
     },
-    "passes": 4,
-    "verdict": "SHORTLIST",
+    "passes": 1,
+    "verdict": "WATCH",
     "notes": [
+      "first ad date hidden behind the newest 50; check in the Ad Library or Foreplay",
+      "50 of the last 7 days' ads went up in one 10-minute batch: a bulk test, weaker than steady launches",
       "climbing and descaling become real once next week's snapshot exists"
     ],
+    "store_type": "single",
     "scanned_at": "2026-12-03"
   },
   {
-    "page_id": "150699474786127",
-    "page_name": "Chariacter/8",
-    "niche": "pets",
-    "found_by": "dog shedding",
-    "product_hint": "6\u00d714mm Door Hinge Thread Repair Screws Kit",
-    "scout_note": "General multi-product store, not a single-product page: the sample mixes door hinge screws, eyeliner, hemming tape and other items, with a 'New Pet Pro Grooming Tool' in only 5 of 50 ads.",
-    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1788802745993059",
-    "total_all": 28764,
-    "total_active": 311,
+    "page_id": "107325014758442",
+    "page_name": "Greatgreats",
+    "niche": "home",
+    "found_by": "cleaning tool",
+    "product_hint": "Ditch the Rake! \ud83c\udf42 Power Through Yard Work in Minutes",
+    "scout_note": "Three titles (150,000 RPM Pocket Hurricane, 2-in-1 Turbo Duster, Ditch the Rake) all seem to describe one handheld high-speed cordless blower or duster pitched for dusting and yard cleanup.",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1723975719343112",
+    "total_all": 2453,
+    "total_active": 490,
     "sampled": 50,
-    "first_ad_days": ">=0.7",
+    "first_ad_days": ">=0.5",
     "new_7d": "50+",
-    "largest_burst": 35,
+    "largest_burst": 19,
     "trend_basis": "first scan; newest 50 ads all in the last 14 days, so no proxy",
-    "active_share": 0.01,
+    "active_share": 0.2,
     "checks": {
       "young": "UNKNOWN",
       "fast": "PASS",
@@ -56,24 +59,25 @@
       "first ad date hidden behind the newest 50; check in the Ad Library or Foreplay",
       "climbing and descaling become real once next week's snapshot exists"
     ],
+    "store_type": "single",
     "scanned_at": "2026-12-03"
   },
   {
-    "page_id": "1087833804405185",
-    "page_name": "Catcornrpets1",
-    "niche": "pets",
-    "found_by": "dog shedding",
-    "product_hint": "Lightweight Foldable Electric Wheelchair",
-    "scout_note": "Despite the pet-style name, 43 of 50 sampled ads push an electric wheelchair (a medical product, out of scope); the portable pet hair dryer and grooming blower appears in only 4 ads.",
-    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=2581733712332087",
-    "total_all": 511,
-    "total_active": 21,
+    "page_id": "687941491058327",
+    "page_name": "Plateful Kitchen",
+    "niche": "home",
+    "found_by": "kitchen gadget",
+    "product_hint": "#1 Vacuum Bag Hack \ud83d\ude32 \ud83d\udc49",
+    "scout_note": "A kitchen brand whose top title is a vacuum bag food storage hack, alongside non-toxic titanium cookware and grocery freshness ads, so likely a vacuum sealer bag product plus a cookware line. Active count equals total count; the ACTIVE filter may have been ignored, so treat the active figure with caution.",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1945035309801948",
+    "total_all": 2097,
+    "total_active": 2097,
     "sampled": 50,
-    "first_ad_days": ">=3.7",
+    "first_ad_days": ">=4.1",
     "new_7d": "50+",
     "largest_burst": 16,
     "trend_basis": "first scan; newest 50 ads all in the last 14 days, so no proxy",
-    "active_share": 0.04,
+    "active_share": 1.0,
     "checks": {
       "young": "UNKNOWN",
       "fast": "PASS",
@@ -86,6 +90,7 @@
       "first ad date hidden behind the newest 50; check in the Ad Library or Foreplay",
       "climbing and descaling become real once next week's snapshot exists"
     ],
+    "store_type": "single",
     "scanned_at": "2026-12-03"
   },
   {
@@ -115,6 +120,7 @@
     "notes": [
       "climbing and descaling become real once next week's snapshot exists"
     ],
+    "store_type": "single",
     "scanned_at": "2026-12-03"
   },
   {
@@ -144,6 +150,314 @@
     "notes": [
       "climbing and descaling become real once next week's snapshot exists"
     ],
+    "store_type": "single",
+    "scanned_at": "2026-12-03"
+  },
+  {
+    "page_id": "468117599724635",
+    "page_name": "Epic Design Pads",
+    "niche": "desk-tech",
+    "found_by": "desk setup",
+    "product_hint": "Order by Dec 4 for Christmas",
+    "scout_note": "Link titles are all printed desk mats in many art designs, plus Christmas order deadline ads.",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1813315506454347",
+    "total_all": 242,
+    "total_active": 102,
+    "sampled": 50,
+    "first_ad_days": ">=24.6",
+    "new_7d": 0,
+    "trend_basis": "proxy: launches last 7 days 0 vs 7 before 34 (first scan)",
+    "active_share": 0.42,
+    "checks": {
+      "young": "UNKNOWN",
+      "fast": "FAIL",
+      "climbing": "FAIL",
+      "not_descaling": "FAIL"
+    },
+    "passes": 0,
+    "verdict": "DROP",
+    "notes": [
+      "first ad date hidden behind the newest 50; check in the Ad Library or Foreplay",
+      "climbing and descaling become real once next week's snapshot exists"
+    ],
+    "store_type": "single",
+    "scanned_at": "2026-12-03"
+  },
+  {
+    "page_id": "1101998706319973",
+    "page_name": "Haylee Winslow",
+    "niche": "desk-tech",
+    "found_by": "desk setup",
+    "product_hint": "Filling the tub is one thing. Getting the water out is another. \ud83d\udec1",
+    "scout_note": "Link titles are lifestyle hooks that rotate between different products over time, with the newest batch about a phone stand and the largest batch about draining a bathtub.",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1503715568362887",
+    "total_all": 44,
+    "total_active": 44,
+    "sampled": 44,
+    "first_ad_days": 100.7,
+    "new_7d": 27,
+    "largest_burst": 13,
+    "trend_basis": "proxy: launches last 7 days 27 vs 7 before 2 (first scan)",
+    "active_share": 1.0,
+    "checks": {
+      "young": "PASS",
+      "fast": "PASS",
+      "climbing": "PASS",
+      "not_descaling": "PASS"
+    },
+    "passes": 4,
+    "verdict": "STORE",
+    "notes": [
+      "climbing and descaling become real once next week's snapshot exists"
+    ],
+    "store_type": "general",
+    "scanned_at": "2026-12-03"
+  },
+  {
+    "page_id": "1409408398925505",
+    "page_name": "Daily Deals Shop",
+    "niche": "pets",
+    "found_by": "cat litter",
+    "product_hint": "Sit back, relax, and enjoy the moment. \ud83d\ude0e",
+    "scout_note": "Small deals store running three product lines: a cat litter routine upgrade (5 ads), an unnamed product titled 'Sit back, relax' (8 ads) and a porch package protector (2 ads).",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1018073867428622",
+    "total_all": 15,
+    "total_active": 8,
+    "sampled": 15,
+    "first_ad_days": 5.7,
+    "new_7d": 15,
+    "largest_burst": 7,
+    "trend_basis": "proxy: launches last 7 days 15 vs 7 before 0 (first scan)",
+    "active_share": 0.53,
+    "checks": {
+      "young": "PASS",
+      "fast": "PASS",
+      "climbing": "PASS",
+      "not_descaling": "PASS"
+    },
+    "passes": 4,
+    "verdict": "STORE",
+    "notes": [
+      "climbing and descaling become real once next week's snapshot exists"
+    ],
+    "store_type": "general",
+    "scanned_at": "2026-12-03"
+  },
+  {
+    "page_id": "101798309674639",
+    "page_name": "Luvorale Finds",
+    "niche": "home",
+    "found_by": "closet organizer",
+    "product_hint": "She Forgot All About the Screen \ud83c\udf08",
+    "scout_note": "Multi-product store, not single product: titles cover shoe storage, jewelry boxes, tree storage bags, catalytic converter cleaner and kids' sticker kits; the shoe storage organizer is the in-niche item (2 titles).",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1809319846958386",
+    "total_all": 75,
+    "total_active": 17,
+    "sampled": 50,
+    "first_ad_days": ">=26.6",
+    "new_7d": 17,
+    "largest_burst": 6,
+    "trend_basis": "proxy: launches last 7 days 17 vs 7 before 0 (first scan)",
+    "active_share": 0.23,
+    "checks": {
+      "young": "UNKNOWN",
+      "fast": "PASS",
+      "climbing": "PASS",
+      "not_descaling": "PASS"
+    },
+    "passes": 3,
+    "verdict": "STORE",
+    "notes": [
+      "first ad date hidden behind the newest 50; check in the Ad Library or Foreplay",
+      "climbing and descaling become real once next week's snapshot exists"
+    ],
+    "store_type": "general",
+    "scanned_at": "2026-12-03"
+  },
+  {
+    "page_id": "106147892324435",
+    "page_name": "Beneficialn",
+    "niche": "desk-tech",
+    "found_by": "cable management",
+    "product_hint": "\u26a1\ufe0f HD TV Antenna \u2013 No Subscription, Easy Setup",
+    "scout_note": "Link titles span dozens of unrelated products such as a TV antenna, a hair piece, drill bits and reading glasses, so this looks like a general catalog store rather than a single-product page.",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=985687174269045",
+    "total_all": 16828,
+    "total_active": 5450,
+    "sampled": 50,
+    "first_ad_days": ">=0.7",
+    "new_7d": "50+",
+    "largest_burst": 25,
+    "trend_basis": "first scan; newest 50 ads all in the last 14 days, so no proxy",
+    "active_share": 0.32,
+    "checks": {
+      "young": "UNKNOWN",
+      "fast": "PASS",
+      "climbing": "UNKNOWN",
+      "not_descaling": "UNKNOWN"
+    },
+    "passes": 1,
+    "verdict": "STORE",
+    "notes": [
+      "first ad date hidden behind the newest 50; check in the Ad Library or Foreplay",
+      "climbing and descaling become real once next week's snapshot exists"
+    ],
+    "store_type": "general",
+    "scanned_at": "2026-12-03"
+  },
+  {
+    "page_id": "493666233825574",
+    "page_name": "Toselfwith",
+    "niche": "desk-tech",
+    "found_by": "cable management",
+    "product_hint": "\ud83c\udf1f2TB USB drive at rock-bottom prices",
+    "scout_note": "Link titles cover many unrelated products such as a USB drive, Christmas gift items, car accessories and beauty items, so this looks like a general catalog store rather than a single-product page.",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=29692604430343064",
+    "total_all": 15709,
+    "total_active": 2109,
+    "sampled": 50,
+    "first_ad_days": ">=0.8",
+    "new_7d": "50+",
+    "largest_burst": 20,
+    "trend_basis": "first scan; newest 50 ads all in the last 14 days, so no proxy",
+    "active_share": 0.13,
+    "checks": {
+      "young": "UNKNOWN",
+      "fast": "PASS",
+      "climbing": "UNKNOWN",
+      "not_descaling": "UNKNOWN"
+    },
+    "passes": 1,
+    "verdict": "STORE",
+    "notes": [
+      "first ad date hidden behind the newest 50; check in the Ad Library or Foreplay",
+      "climbing and descaling become real once next week's snapshot exists"
+    ],
+    "store_type": "general",
+    "scanned_at": "2026-12-03"
+  },
+  {
+    "page_id": "732574396598826",
+    "page_name": "The Backyard Weekenders",
+    "niche": "home",
+    "found_by": "closet organizer",
+    "product_hint": "\ud83e\udd2f\ud83d\udd27 ONE SOCKET, MULTIPLE SIZES - THE TOOLBOX UPGRADE YOU NEVER KNEW YOU NEEDED!",
+    "scout_note": "Multi-product gadget store leaning to hand tools (universal socket, ratchet, magnetic pickup, multimeter); the over-door storage organizer that matched the search is only 2 of 50 sampled ads. Active count equals total count; the ACTIVE filter may have been ignored, so treat the active figure with caution.",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=2094864894523177",
+    "total_all": 406,
+    "total_active": 406,
+    "sampled": 50,
+    "first_ad_days": ">=1.9",
+    "new_7d": "50+",
+    "largest_burst": 12,
+    "trend_basis": "first scan; newest 50 ads all in the last 14 days, so no proxy",
+    "active_share": 1.0,
+    "checks": {
+      "young": "UNKNOWN",
+      "fast": "PASS",
+      "climbing": "UNKNOWN",
+      "not_descaling": "UNKNOWN"
+    },
+    "passes": 1,
+    "verdict": "STORE",
+    "notes": [
+      "first ad date hidden behind the newest 50; check in the Ad Library or Foreplay",
+      "climbing and descaling become real once next week's snapshot exists"
+    ],
+    "store_type": "general",
+    "scanned_at": "2026-12-03"
+  },
+  {
+    "page_id": "169149716277955",
+    "page_name": "Visulong.VI03",
+    "niche": "home",
+    "found_by": "closet organizer",
+    "product_hint": "\ud83d\udd252,649 sold in last 24 hours\ud83d\udd25",
+    "scout_note": "General dropship store with dozens of unrelated products (crevice brushes, stove gap covers, can opener, games, apparel); the hanging hat holder that matched the search did not appear in the 50-ad sample.",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=2464915447379306",
+    "total_all": 17134,
+    "total_active": 2146,
+    "sampled": 50,
+    "first_ad_days": ">=0.8",
+    "new_7d": "50+",
+    "largest_burst": 13,
+    "trend_basis": "first scan; newest 50 ads all in the last 14 days, so no proxy",
+    "active_share": 0.13,
+    "checks": {
+      "young": "UNKNOWN",
+      "fast": "PASS",
+      "climbing": "UNKNOWN",
+      "not_descaling": "UNKNOWN"
+    },
+    "passes": 1,
+    "verdict": "STORE",
+    "notes": [
+      "first ad date hidden behind the newest 50; check in the Ad Library or Foreplay",
+      "climbing and descaling become real once next week's snapshot exists"
+    ],
+    "store_type": "general",
+    "scanned_at": "2026-12-03"
+  },
+  {
+    "page_id": "150699474786127",
+    "page_name": "Chariacter/8",
+    "niche": "pets",
+    "found_by": "dog shedding",
+    "product_hint": "6\u00d714mm Door Hinge Thread Repair Screws Kit",
+    "scout_note": "General multi-product store, not a single-product page: the sample mixes door hinge screws, eyeliner, hemming tape and other items, with a 'New Pet Pro Grooming Tool' in only 5 of 50 ads.",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=1788802745993059",
+    "total_all": 28764,
+    "total_active": 311,
+    "sampled": 50,
+    "first_ad_days": ">=0.7",
+    "new_7d": "50+",
+    "largest_burst": 35,
+    "trend_basis": "first scan; newest 50 ads all in the last 14 days, so no proxy",
+    "active_share": 0.01,
+    "checks": {
+      "young": "UNKNOWN",
+      "fast": "PASS",
+      "climbing": "UNKNOWN",
+      "not_descaling": "UNKNOWN"
+    },
+    "passes": 1,
+    "verdict": "STORE",
+    "notes": [
+      "first ad date hidden behind the newest 50; check in the Ad Library or Foreplay",
+      "climbing and descaling become real once next week's snapshot exists"
+    ],
+    "store_type": "general",
+    "scanned_at": "2026-12-03"
+  },
+  {
+    "page_id": "1087833804405185",
+    "page_name": "Catcornrpets1",
+    "niche": "pets",
+    "found_by": "dog shedding",
+    "product_hint": "Lightweight Foldable Electric Wheelchair",
+    "scout_note": "Despite the pet-style name, 43 of 50 sampled ads push an electric wheelchair (a medical product, out of scope); the portable pet hair dryer and grooming blower appears in only 4 ads.",
+    "example_snapshot_url": "https://www.facebook.com/ads/library/?id=2581733712332087",
+    "total_all": 511,
+    "total_active": 21,
+    "sampled": 50,
+    "first_ad_days": ">=3.7",
+    "new_7d": "50+",
+    "largest_burst": 16,
+    "trend_basis": "first scan; newest 50 ads all in the last 14 days, so no proxy",
+    "active_share": 0.04,
+    "checks": {
+      "young": "UNKNOWN",
+      "fast": "PASS",
+      "climbing": "UNKNOWN",
+      "not_descaling": "UNKNOWN"
+    },
+    "passes": 1,
+    "verdict": "OUT OF SCOPE",
+    "notes": [
+      "first ad date hidden behind the newest 50; check in the Ad Library or Foreplay",
+      "climbing and descaling become real once next week's snapshot exists"
+    ],
+    "store_type": "out_of_scope",
     "scanned_at": "2026-12-03"
   }
 ]

@@ -158,7 +158,14 @@ def score_page(page, scanned_at, snapshots=()):
         verdict = "WATCH"
     if total_all and total_active is not None:
         out["active_share"] = round(total_active / total_all, 2)
-    out.update(checks=checks, passes=passes, verdict=verdict, notes=notes)
+    # The four checks only mean something for a page that sells one product. A general store's
+    # ad count is spread over dozens of products; the scan agent records which kind it is.
+    store_type = page.get("store_type", "single")
+    if store_type == "general":
+        verdict = "STORE"
+    elif store_type == "out_of_scope":
+        verdict = "OUT OF SCOPE"
+    out.update(checks=checks, passes=passes, verdict=verdict, notes=notes, store_type=store_type)
     return out
 
 
@@ -198,7 +205,12 @@ def write_snapshots(rows, scored):
             w.writerow(keep[key])
 
 
-ORDER = {"SHORTLIST": 0, "WATCH": 1, "DROP": 2, "NO DATA": 3}
+def clean(text):
+    """Advertiser text goes into a markdown table: no pipes, and dashes become commas."""
+    return text.replace("|", "/").replace(" \u2013 ", ", ").replace(" \u2014 ", ", ").replace("\u2013", "-").replace("\u2014", ", ")
+
+
+ORDER = {"SHORTLIST": 0, "WATCH": 1, "DROP": 2, "STORE": 3, "OUT OF SCOPE": 4, "NO DATA": 5}
 
 
 def sort_key(s):
@@ -219,7 +231,8 @@ def report(scored, meta, folder):
         "**climbing** (more ads than before), **not descaling** (active ads not cut). "
         "A SHORTLIST page is a lead, not a winner: ad counts show how hard a page tests, not whether it profits. "
         "Every lead still needs the CLAUDE.md section 2 exclusions, a US-stock check, a patent and trademark "
-        "check and `scripts/economics.py` before Gate 1.",
+        "check and `scripts/economics.py` before Gate 1. STORE means a general store selling many unrelated products, "
+        "where the ad count says nothing about any one product.",
         "",
         "Source: Meta Ad Library through the Meta Ads connector (`ads_library_search`), newest 50 ads per page. "
         "Counts are Meta's estimates (ESTIMATED).",
@@ -232,13 +245,13 @@ def report(scored, meta, folder):
         page = s.get("page_name") or s.get("page_id")
         if s.get("example_snapshot_url"):
             page = f"[{page}]({s['example_snapshot_url']})"
-        hint = (s.get("product_hint") or "").replace("|", "/")[:60]
+        hint = clean(s.get("product_hint") or "")[:60]
         notes = "; ".join(([s["scout_note"]] if s.get("scout_note") else []) + s.get("notes", [])
                            + ([s["trend_basis"]] if s.get("trend_basis") else []))
         lines.append(
             f"| {s['verdict']} | {s.get('niche')} | {page} | {hint} | {s.get('total_all')} / {s.get('total_active')} | "
             f"{s.get('new_7d')} | {sym[c['young']]} ({s.get('first_ad_days', '?')} d) | {sym[c['fast']]} | "
-            f"{sym[c['climbing']]} | {sym[c['not_descaling']]} | {notes.replace('|', '/')} |")
+            f"{sym[c['climbing']]} | {sym[c['not_descaling']]} | {clean(notes)} |")
     lines += ["", "## Searches run", ""]
     for m in meta:
         for q in m["queries"]:

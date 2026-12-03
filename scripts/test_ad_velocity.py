@@ -74,6 +74,13 @@ def test_no_samples():
     assert r["verdict"] == "NO DATA"
 
 
+def test_general_store_is_not_a_lead():
+    s = [NOW - DAY * (i % 7) - 3600 * i for i in range(15)] + [NOW - DAY * (8 + i % 6) for i in range(15)]
+    p = page(s, total_active=25)
+    p["store_type"] = "general"
+    assert score_page(p, SCAN)["verdict"] == "STORE"
+
+
 if __name__ == "__main__":
     tests = [v for k, v in sorted(globals().items()) if k.startswith("test_")]
     for t in tests:
